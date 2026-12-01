@@ -47,6 +47,9 @@ His research focuses on **target speaker extraction, speech enhancement, and dee
 - Deep learning for speech & audio  
 
 <h2 id="Publications"> Publications</h2>  
+
+**November 2026** · Our preprint “[Efficient and Reliable Sound Bubble Extraction for Hearables](https://arxiv.org/pdf/2611.38867)” is now available on arXiv. [Audio demo](https://heshulin.github.io/rc-tf-skimnet-demo/).
+
 <div style="text-align:justify;text-justify:inter-word;" markdown="1">
 {% assign pubs_data = site.data.scholar_publications %}
 {% if pubs_data and pubs_data.publications and pubs_data.publications.size > 0 %}
